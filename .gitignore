@@ -3,6 +3,9 @@
 *.out
 *.app
 
+# Runtime data (created when you choose "Save Records" in the program)
+AirlineData.txt
+
 # IDE / Code Editor files
 .vscode/
 .vs/
